@@ -3,7 +3,6 @@
 ```java
 x = "str"
 match(x) {
-
     case "": {
         println("Empty")
     }
@@ -29,7 +28,7 @@ y = match(x) {
 }
 
 
-// Вывод: Fill
+//Вывод: Fill
 print(y)
 ```
 
