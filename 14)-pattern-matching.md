@@ -18,10 +18,10 @@ match(x) {
 В данном случае будет выполнен блок кода case "str", так как x равен "str", поэтому в консоль выводиться Fill.
 
 match-case, как и функции, умеет возвращать значения:
-
+```java
 x = "str"
 
-```java
+
 y = match(x) {
     case "": { return "Empty" }
     case "str": { return "Fill" }
